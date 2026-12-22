@@ -1,0 +1,14 @@
+/bin/
+/obj/
+/.vs/
+*.user
+*.suo
+*.tmp
+*.exe
+*.pfx
+*.p12
+*.key
+.env*
+/self-test-error.txt
+/profiles.xml
+/restore.xml

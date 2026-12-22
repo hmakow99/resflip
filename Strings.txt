@@ -1,0 +1,55 @@
+new|Новый профиль|New profile|Nuevo perfil|Nouveau profil|新建配置|Novo perfil
+profiles|ПРОФИЛИ|PROFILES|PERFILES|PROFILS|配置列表|PERFIS
+auto|Автопереключение|Auto switching|Cambio automático|Bascule automatique|自动切换|Troca automática
+startup|Запуск с Windows|Start with Windows|Iniciar con Windows|Lancer avec Windows|开机启动|Iniciar com Windows
+delete|Удалить|Delete|Eliminar|Supprimer|删除|Excluir
+save|Сохранить профиль|Save profile|Guardar perfil|Enregistrer le profil|保存配置|Salvar perfil
+test|Проверить · 15 с|Test · 15 s|Probar · 15 s|Tester · 15 s|测试 · 15 秒|Testar · 15 s
+name|Название профиля|Profile name|Nombre del perfil|Nom du profil|配置名称|Nome do perfil
+program|Программа или игра|App or game|Aplicación o juego|Application ou jeu|应用或游戏|Aplicativo ou jogo
+browse|Обзор…|Browse…|Examinar…|Parcourir…|浏览…|Procurar…
+hint|Укажите имя файла, например cs2.exe, или выберите его на диске|Enter a file name such as cs2.exe or browse for the file|Escribe un nombre de archivo como cs2.exe o busca el archivo en el disco|Saisissez un nom de fichier comme cs2.exe ou sélectionnez le fichier sur le disque|输入文件名（例如 cs2.exe）或在磁盘上选择文件|Digite o nome do arquivo, como cs2.exe, ou selecione o arquivo no disco
+refresh|↻  Обновить|↻  Refresh|↻  Actualizar|↻  Actualiser|↻  刷新|↻  Atualizar
+monitors|Мониторы|Displays|Pantallas|Écrans|显示器|Monitores
+restoreHint|После закрытия программы исходные настройки экранов вернутся автоматически|Display settings are restored automatically when the app closes|Al cerrar la aplicación se restaurarán los ajustes originales de pantalla|Les réglages d’origine des écrans seront rétablis à la fermeture de l’application|应用关闭后，显示器将自动恢复原始设置|As configurações originais dos monitores serão restauradas ao fechar o aplicativo
+open|Открыть Resflip|Open Resflip|Abrir Resflip|Ouvrir Resflip|打开 Resflip|Abrir Resflip
+pause|Вернуть экраны и приостановить|Restore displays and pause|Restaurar pantallas y pausar|Restaurer les écrans et suspendre|恢复显示设置并暂停|Restaurar monitores e pausar
+retain|Оставить текущие настройки экранов|Keep current display settings|Conservar los ajustes de pantalla actuales|Conserver les réglages actuels des écrans|保留当前显示设置|Manter as configurações atuais dos monitores
+confirmKeep|Отказаться от восстановления и оставить текущие настройки Windows?|Skip recovery and keep the current Windows settings?|¿Omitir la restauración y conservar los ajustes actuales de Windows?|Ignorer la restauration et conserver les réglages actuels de Windows ?|放弃恢复并保留当前 Windows 设置？|Ignorar a restauração e manter as configurações atuais do Windows?
+exit|Выход|Exit|Salir|Quitter|退出|Sair
+apps|Программы|Applications|Aplicaciones|Applications|应用程序|Aplicativos
+confirmDelete|Удалить профиль «{0}»?|Delete profile “{0}”?|¿Eliminar el perfil «{0}»?|Supprimer le profil « {0} » ?|删除配置“{0}”？|Excluir o perfil “{0}”?
+discard|Отменить несохранённые изменения?|Discard unsaved changes?|¿Descartar los cambios sin guardar?|Abandonner les modifications non enregistrées ?|放弃未保存的更改？|Descartar alterações não salvas?
+empty|Здесь появятся ваши сохранённые профили|Saved profiles will appear here|Aquí aparecerán tus perfiles guardados|Vos profils enregistrés apparaîtront ici|保存的配置将显示在这里|Os perfis salvos aparecerão aqui
+edit|Настройки профиля|Profile settings|Ajustes del perfil|Paramètres du profil|配置设置|Configurações do perfil
+unavailable|Режим недоступен — выберите другое разрешение|Choose another resolution because this mode is unavailable|Elige otra resolución porque este modo no está disponible|Choisissez une autre résolution car ce mode est indisponible|该模式不可用，请选择其他分辨率|Escolha outra resolução porque este modo está indisponível
+primary|Основной|Primary|Principal|Principal|主显示器|Principal
+missing|При сохранении будут удалены настройки недоступного монитора|Saving will remove settings for the unavailable display|Al guardar se eliminarán los ajustes de la pantalla no disponible|L’enregistrement supprimera les réglages de l’écran indisponible|保存时将删除不可用显示器的设置|Ao salvar, as configurações do monitor indisponível serão removidas
+exe|Укажите исполняемый файл программы|Choose an executable file|Selecciona un archivo ejecutable|Sélectionnez un fichier exécutable|请选择可执行文件|Escolha um arquivo executável
+duplicate|Профиль для этой программы уже существует|This app already has a profile|Ya existe un perfil para esta aplicación|Un profil existe déjà pour cette application|此应用已有配置|Este aplicativo já tem um perfil
+one|Оставьте включённым хотя бы один монитор|Keep at least one display on|Deja al menos una pantalla encendida|Gardez au moins un écran allumé|请至少保留一台显示器开启|Mantenha pelo menos um monitor ligado
+choose|Выберите разрешение или отключение монитора|Choose a resolution or turn off a display|Elige una resolución o apaga una pantalla|Choisissez une résolution ou désactivez un écran|请选择分辨率或关闭一台显示器|Escolha uma resolução ou desligue um monitor
+stop|Вернуть и приостановить|Restore and pause|Restaurar y pausar|Restaurer et suspendre|恢复并暂停|Restaurar e pausar
+waiting|Ожидание запуска программы|Waiting for an app to start|Esperando a que se inicie una aplicación|En attente du lancement d’une application|正在等待应用启动|Aguardando o início de um aplicativo
+paused|Автопереключение приостановлено|Auto switching paused|Cambio automático en pausa|Bascule automatique suspendue|自动切换已暂停|Troca automática pausada
+recovery|Требуется восстановление экранов|Display recovery required|Es necesario restaurar las pantallas|Restauration des écrans nécessaire|需要恢复显示设置|É preciso restaurar os monitores
+active|Активен профиль «{0}»|Profile “{0}” is active|Perfil «{0}» activo|Profil « {0} » actif|配置“{0}”已启用|Perfil “{0}” ativo
+retry|Не удалось вернуть экраны — повторите восстановление|Display recovery failed — try again|No se pudieron restaurar las pantallas, vuelve a intentarlo|Échec de la restauration des écrans, réessayez|无法恢复显示设置，请重试|Falha ao restaurar os monitores, tente novamente
+timer|Проверка экрана · возврат через {0} с|Display test · restoring in {0} s|Prueba de pantalla · restauración en {0} s|Test d’affichage · restauration dans {0} s|显示测试 · {0} 秒后恢复|Teste de tela · restauração em {0} s
+confirmExit|Выйти без восстановления экранов?|Exit without restoring displays?|¿Salir sin restaurar las pantallas?|Quitter sans restaurer les écrans ?|要在不恢复显示设置的情况下退出吗？|Sair sem restaurar os monitores?
+monitor|Монитор|Display|Pantalla|Écran|显示器|Monitor
+changing|Повторите попытку после завершения настройки экранов|Try again when display configuration is complete|Inténtalo de nuevo cuando termine la configuración de las pantallas|Réessayez une fois la configuration des écrans terminée|请在显示配置完成后重试|Tente novamente quando a configuração dos monitores terminar
+keep|Без изменений|No change|Sin cambios|Inchangé|保持不变|Sem alterações
+off|Отключить|Turn off|Apagar|Désactiver|关闭|Desligar
+extend|Выберите расширенный рабочий стол вместо дублирования|Switch from duplicate to extended desktop mode|Cambia de duplicar a extender el escritorio|Passez du mode dupliqué au bureau étendu|请将复制模式切换为扩展模式|Altere o modo de duplicação para área de trabalho estendida
+disconnected|Монитор из профиля недоступен — проверьте подключения|A display in this profile is unavailable — check connections|Una pantalla del perfil no está disponible, comprueba las conexiones|Un écran du profil est indisponible, vérifiez les branchements|配置中的显示器不可用，请检查连接|Um monitor do perfil está indisponível, verifique as conexões
+mode|Режим {0} недоступен на {1}|Mode {0} is unavailable on {1}|El modo {0} no está disponible en {1}|Le mode {0} est indisponible sur {1}|{1} 不支持模式 {0}|O modo {0} não está disponível em {1}
+overlap|Не удалось расположить экраны без пересечения|Could not arrange displays without overlap|No se pudieron colocar las pantallas sin superposición|Impossible de disposer les écrans sans chevauchement|无法排列显示器而不重叠|Não foi possível organizar os monitores sem sobreposição
+different|Windows выбрала другую конфигурацию экранов|Windows selected a different display configuration|Windows seleccionó otra configuración de pantalla|Windows a choisi une autre configuration d’affichage|Windows 选择了其他显示配置|O Windows escolheu outra configuração de tela
+enable|Включить профиль|Enable profile|Activar perfil|Activer le profil|启用配置|Ativar perfil
+disable|Отключить профиль|Disable profile|Desactivar perfil|Désactiver le profil|停用配置|Desativar perfil
+language|Язык|Language|Idioma|Langue|语言|Idioma
+removeRules|Сохранить профиль без прежних настроек недоступных экранов или режимов?|Save without the previous settings for unavailable displays or modes?|¿Guardar sin los ajustes anteriores de pantallas o modos no disponibles?|Enregistrer sans les anciens réglages des écrans ou modes indisponibles ?|保存时要忽略不可用显示器或模式的原有设置吗？|Salvar sem as configurações anteriores de monitores ou modos indisponíveis?
+about|О программе|About|Acerca de|À propos|关于|Sobre
+developer|Разработчик|Developer|Desarrollador|Développeur|开发者|Desenvolvedor
+close|Закрыть|Close|Cerrar|Fermer|关闭|Fechar

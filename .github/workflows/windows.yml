@@ -1,0 +1,27 @@
+name: Windows build
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Build Resflip
+        shell: powershell
+        run: .\build.ps1
+      - name: Test profiles and render the interface
+        shell: powershell
+        run: |
+          & .\bin\Resflip.exe --self-test --render | Out-Null
+          if ($LASTEXITCODE -ne 0) {
+            Get-Content .\self-test-error.txt -ErrorAction SilentlyContinue
+            throw 'Resflip self-test failed'
+          }
+          if (!(Test-Path .\bin\preview.png)) { throw 'Preview missing' }
